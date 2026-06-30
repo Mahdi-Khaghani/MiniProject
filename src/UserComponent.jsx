@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import "./UserComponent.css";
 
 const UserComponent = () => {
   const [age, setAge] = useState(20);
@@ -17,14 +18,30 @@ const UserComponent = () => {
     }
   }, [age]);
   return (
-    <div>
-      <h1>UserComponent</h1>
-      <button onClick={() => setAge((prev) => prev + 1)}>Change Age</button>
-      <ul>
-        <li>Name : Mahdi</li>
-        <li>Age : {age}</li>
-        <li>Email : MahdiKh123@gmail.com</li>
-      </ul>
+    <div className="user-container">
+      <h1 className="user-title">UserComponent</h1>
+      <div class="separator-container">
+        <div class="mini-separator"></div>
+      </div>
+      <button onClick={() => setAge((prev) => prev + 1)} className="change-btn">
+        Change Age
+      </button>
+      <div class="card-container">
+        <ul class="info-list-minimal">
+          <li class="info-item-minimal">
+            <span>:Name</span>
+            <span>Mahdi</span>
+          </li>
+          <li class="info-item-minimal">
+            <span>:Family</span>
+            <span>Khaghani</span>
+          </li>
+          <li class="info-item-minimal">
+            <span>:Age</span>
+            <span>{age}</span>
+          </li>
+        </ul>
+      </div>
     </div>
   );
 };

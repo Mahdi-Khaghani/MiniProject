@@ -5,12 +5,24 @@ import GuestComponent from "./GuestComponent";
 function App() {
   const [isLogined, setIsLogined] = useState(false);
   return (
-    <div>
-      <button onClick={() => setIsLogined(!isLogined)}>
-        {isLogined ? "Logout" : "Login"}
-      </button>
-      {isLogined ? <UserComponent/> : <GuestComponent/>}
-    </div>
+    <>
+      <header class="main-header">
+        <div className="btn-content">
+          <button onClick={() => setIsLogined(!isLogined)} className="btn">
+            {isLogined ? "Logout" : "Login"}
+          </button>
+        </div>
+        <div class="spacer">
+          <img src="/react.svg" alt="" />
+        </div>
+        <div class="gradient-line"></div>
+      </header>
+      <div className="parent">
+        <div className="main-app">
+          {isLogined ? <UserComponent /> : <GuestComponent />}
+        </div>
+      </div>
+    </>
   );
 }
 

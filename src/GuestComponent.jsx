@@ -1,8 +1,13 @@
+import "./GuestComponent.css";
+
 const GuestComponent = () => {
   return (
-    <div>
-      <h1>GuestComponent</h1>
-      <p>Please login to see your information</p>
+    <div className="guest-container">
+      <h1 className="guest-title">GuestComponent</h1>ّ
+      <div class="gradient-divider"></div>
+      <div className="guest-des">
+        <p>Please login to see your information</p>
+      </div>
     </div>
   );
 };
